@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">
+    <title>Cüzdan - Finans Kokpiti</title>
+    <style>
+        /* Sadece bu sayfaya özel basit tablo tasarımı */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+
+        th,
+        td {
+            padding: 15px;
+            text-align: left;
+            border-bottom: 1px solid var(--metin-gri);
+        }
+
+        th {
+            color: var(--sari-ana);
+        }
+    </style>
+</head>
+
+<body>
+    <div class="layout">
+        <nav class="sidebar">
+            <a href="index.html">Kokpit</a>
+            <a href="wallet.html">Cüzdan</a>
+            <a href="settings.html">Ayarlar</a>
+        </nav>
+
+        <main class="content">
+            <h1>Cüzdan Bakiyesi</h1>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Varlık</th>
+                        <th>Miktar</th>
+                        <th>Değer (TRY)</th>
+                        <th>İşlem</th>
+                    </tr>
+                </thead>
+                <tbody id="wallet-data">
+                </tbody>
+            </table>
+        </main>
+    </div>
+    <script src="app.js"></script>
+</body>
+
+</html>
